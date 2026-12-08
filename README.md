@@ -1,1 +1,5 @@
-This is a course Im currently enrolled in to gain theoritical knowledge and hands on experience of Generative AI. I'd be updating this repositry whenever I learn something new and try it practically as it shows my commitment and passion for the field.
+# GenAI Course Progress
+
+I’m taking a generative AI course and using this repo to keep my notebooks and projects in one place. So far I’ve built chatbots with LangChain and LangGraph, tried conversational RAG and multi-agent workflows, and made a small Streamlit app that summarizes YouTube videos and web pages.
+
+I’ll add more as I work through the course.
